@@ -23,3 +23,5 @@ Your API key stays in `key.txt` and is never written in the code.
 
 ## Tools used
 Python, FastAPI, Uvicorn, Gemini API (generation and embeddings), pypdf, JSON
+## Tests
+With the API running, run `test_bot.py` to check the bot's answers. It asks several questions and checks that the answers are correct, including questions the PDFs can't answer, where the bot should refuse to guess.
