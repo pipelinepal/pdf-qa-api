@@ -98,4 +98,5 @@ def ask(q: Question):
     if response is not None and response.status_code == 200:
         answer = response.json()["candidates"][0]["content"]["parts"][0]["text"]
         return {"answer": answer, "sources": sources}
-    return {"error": "Google returned status " + str(response.status_code) + ". Try again in a minute."}
+    status = response.status_code if response is not None else "no response"
+    return {"error": "Google returned status " + str(status) + ". Try again in a minute."}
